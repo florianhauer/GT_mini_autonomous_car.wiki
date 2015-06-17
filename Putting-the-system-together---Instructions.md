@@ -11,6 +11,5 @@
 
 # The Computing Board - Jetson TK1 from Nvidia
 - Flash with the Grinch kernel 19.3.8 (https://devtalk.nvidia.com/default/topic/766303/embedded-systems/-customkernel-the-grinch-19-3-8-for-jetson-tk1-developed/) to enables more features
-- Prevent updates from breaking your graphics:
-    sudo apt-mark hold xserver-xorg-core
+- Prevent updates from breaking your graphics: 'sudo apt-mark hold xserver-xorg-core'
 - Add Wi-Fi card
