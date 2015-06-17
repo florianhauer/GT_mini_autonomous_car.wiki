@@ -9,8 +9,14 @@ h2. The Car - Traxxas Rally 1/10
 * Place 4 stand off screws instead of regular screws to hold computer and sensors
 * Attach extra battery for computer and sensors
 !images/car_with_top.jpg!
+!images/car_overview.jpg!
+!images/car_stand_off_screw.jpg!
+!images/car_battery1.jpg!
+!images/car_battery2.jpg!
 
 h2. The Computing Board - Jetson TK1 from Nvidia
 * Flash with the Grinch kernel 19.3.8 ("link":https://devtalk.nvidia.com/default/topic/766303/embedded-systems/-customkernel-the-grinch-19-3-8-for-jetson-tk1-developed/) to enables more features
 * Prevent updates from breaking your graphics: @sudo apt-mark hold xserver-xorg-core@
 * Add Wi-Fi card
+!images/board.jpg!
+!images/wifi_card.jpg!
