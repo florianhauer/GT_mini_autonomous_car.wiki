@@ -7,8 +7,8 @@ h2. Our Set up
 * Fixed IP for the car 192.169.0.99
 * Fixed IP for the base station 192.169.0.98
 * Create names for the machines: car, base by adding the following lines in /etc/hosts
-@192.169.0.99 car
-192.169.0.98 base@
+@192.169.0.99 car@
+@192.169.0.98 base@
 * Set up ssh key ("link":http://www.linuxproblem.org/art_9.html)
 
 h2. Connect to the car
