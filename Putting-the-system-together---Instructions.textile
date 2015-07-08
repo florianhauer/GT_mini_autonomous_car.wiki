@@ -21,3 +21,6 @@ h2. The Computing Board - Jetson TK1 from Nvidia
 * Add Wi-Fi card
 !images/board.jpg!
 !images/wifi_card.jpg!
+
+h2. Installing Software
+* Install ROS Indigo for ARM ("link":http://wiki.ros.org/indigo/Installation/UbuntuARM)
