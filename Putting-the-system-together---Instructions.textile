@@ -17,6 +17,7 @@ h2. The Car - Traxxas Rally 1/10
 h2. The Computing Board - Jetson TK1 from Nvidia
 * Flash with the Grinch kernel 19.3.8 ("link":https://devtalk.nvidia.com/default/topic/766303/embedded-systems/-customkernel-the-grinch-19-3-8-for-jetson-tk1-developed/) to enables more features
 * Prevent updates from breaking your graphics: @sudo apt-mark hold xserver-xorg-core@
+* Update the software: @sudo apt-get update@ and @sudo apt-get upgrade@
 * Add Wi-Fi card
 !images/board.jpg!
 !images/wifi_card.jpg!
