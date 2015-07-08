@@ -24,4 +24,6 @@ h2. The Computing Board - Jetson TK1 from Nvidia
 
 h2. Installing Software
 * Install git @sudo apt-get install git@
+* Install a C++ compiler @sudo apt-get install build-essential@
 * Install ROS Indigo for ARM ("link":http://wiki.ros.org/indigo/Installation/UbuntuARM)
+* Create a ROS workspace ("link":http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment#Create_a_ROS_Workspace)
