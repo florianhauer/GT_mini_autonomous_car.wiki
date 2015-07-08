@@ -1,0 +1,14 @@
+Once the board is setup on the car, it is no convenient to plug in a screen and a keyboard to do something.
+Moreover, the ARM processor is not the best to run Rviz.
+
+We will then use another computer as a base station connected to the car via WiFi.
+
+h2. Set up
+* Wi-Fi network: 192.169.0.0 to 192.169.0.255
+* Fixed IP for the car 192.169.0.99
+* Fixed IP for the base station 192.169.0.98
+* Create names for the machines: car, base
+* Set up ssh key
+
+h2. Connect to the car
+* ssh car
