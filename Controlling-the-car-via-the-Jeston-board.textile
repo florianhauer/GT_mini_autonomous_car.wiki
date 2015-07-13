@@ -1,2 +1,9 @@
+Make sure the car battery is fully charged and set the ESC to use mode 3 (50%,"link":https://traxxas.com/support/Programming-Your-Traxxas-Electronic-Speed-Control) to reduced the risk the power of the car until everything works.
+
 h2. Electronics
+We use the PWM of the Jetson board to control the servos, but the voltage level is 1.8V which is too low to command the servos and also, the board does not provide enough power and the PWM pins.
+
+PWM is used to generate the control signal.
+An optoisolator is used to separate/connect the board electronics and the car electronics. It prevents any surcharge in the car electronics to damage the board and adapts the voltage level of the control signal to the car electronics level.
+The optoisolator ouput is connected to the steering servo to control the steering and to the ESC to control the throttle. For the car electronics, VCC and ground are available on the servo cable connected to the ESC.
 
