@@ -20,7 +20,7 @@ h2. Controlling from the command line
 
 h2. Controlling with a joystick
 * Clone the Github repository in your catkin workspace
-@git clone git@@github.com:florianhauer/GT_mini_autonomous_car.git@
+@git clone git@@@github.com:florianhauer/GT_mini_autonomous_car.git@
 * Install the dependencies
 @sudo apt-get install ros-indigo-interactive-markers@
 * Compile the package
