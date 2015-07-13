@@ -14,3 +14,14 @@ We put tape on the steering servo cable on both side of the connector to identif
 The splits are made here with old servo cable because I didn't have split wires.
 !images/optoisolator1.jpg!
 !images/optoisolator2.jpg!
+
+h2. Controlling from the command line
+
+
+h2. Controlling with a joystick
+* Clone the Github repository in your catkin workspace
+@git clone git\@github.com:florianhauer/GT_mini_autonomous_car.git@
+* Install the dependencies
+@sudo apt-get install ros-indigo-interactive-markers  @
+* Compile the package
+@catkin_make@
