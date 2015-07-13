@@ -25,7 +25,7 @@ h2. Controlling with a joystick
 @sudo apt-get install ros-indigo-interactive-markers ros-indigo-joy@
 * Compile the package
 @catkin_make@
-* The axis might be different depending on your joystick (jstest-gtk "link":https://apps.ubuntu.com/cat/applications/raring/jstest-gtk/ can be used to identify the axis), they can be updated in @joy_to_servo/launch/joy_to_servo.launch@
+* The axis might be different depending on your joystick ("jstest-gtk":https://apps.ubuntu.com/cat/applications/raring/jstest-gtk/ can be used to identify the axis), they can be updated in @joy_to_servo/launch/joy_to_servo.launch@
 * Launch
 @roslaunch racecar teleop.launch@
 * If the axis are setup properly, you should be able to control the steering and the throttle with your joystick 
