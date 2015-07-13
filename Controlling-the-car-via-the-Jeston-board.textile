@@ -26,3 +26,7 @@ h2. Controlling with a joystick
 * Compile the package
 @catkin_make@
 * The axis might be different depending on your joystick, they can be updated in @joy_to_servo/launch/joy_to_servo.launch@
+* Launch
+@roslaunch racecar teleop.launch@
+* If the axis are setup properly, you should be able to control the steering and the throttle with your joystick
+* This file also launches the software emergency stop, 2 buttons of the joystick control the trigger and release of the e-stop. The e-stop can also be triggered by other nodes. When the e-stop is triggered, no more commands can be send to the car until it is released.
