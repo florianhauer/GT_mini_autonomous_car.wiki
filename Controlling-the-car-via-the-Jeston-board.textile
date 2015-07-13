@@ -25,3 +25,4 @@ h2. Controlling with a joystick
 @sudo apt-get install ros-indigo-interactive-markers ros-indigo-joy@
 * Compile the package
 @catkin_make@
+* The axis might be different depending on your joystick, they can be updated in @joy_to_servo/launch/joy_to_servo.launch@
