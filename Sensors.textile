@@ -29,11 +29,12 @@ h2. IMU
 
 
 h2. Optical flow sensor px4flow
+!images/px4flow.jpg!
 * Get the sources, in your catkin workspace source directory
 @git clone git@@@github.com:cvg/px-ros-pkg.git@
 * Build the package, in you catkin workspace
 @catkin_make@
-* Connect the sensor with a USB cable
+* Connect the sensor with a USB cable and remove the protection lid from the camera
 * In src/px-ros-pkg/drivers/px4flow/launch/px4flow_parameters.yaml, set up the right interface, ttyACM0 for me
 * Launch 
 @roslaunch src/px-ros-pkg/drivers/px4flow/launch/px4flow.launch@
