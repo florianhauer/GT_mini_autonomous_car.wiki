@@ -12,7 +12,7 @@ h2. Laser rangefinder Hokuyo
 * Connect the Ethernet to the board and power the Hokuyo connecting the battery to the Jack barrel
 * A blue light should turn on on the Hokuyo, and a new network should be detected on the board
 * On the Jetson, edit the new network:
-    ** Set a fixed IP 192.168.0.1 with mask 255.255.255.0 in IPv4 Settings
+    ** Set a fixed IP 192.168.0.1 with mask 255.255.255.0 and gateway 192.168.0.10 in IPv4 Settings
     ** Click the Routes... button and select "Use this connection only for ressources on its network"
 * The connection to the new network should now be established. You might want to power off and on the Hokuyo to reset the connection properly.
 * To test, we need to install some packages:
