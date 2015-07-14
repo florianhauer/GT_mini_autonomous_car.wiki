@@ -18,3 +18,8 @@ h2. Laser rangefinder Hokuyo
 * To test, we need to install some packages:
    ** @sudo apt-get install ros-indigo-urg-node@ to communicate with the Hokuyo
    ** @sudo apt-get install ros-indigo-rviz ros-indigo-rqt*@ for visualization
+* Launch the following in different terminals:
+    ** @roscore@ to start ROS
+    ** @rosrun tf static_transform_publisher 0.0 0.0 0.0 0.0 0.0 0.0 map laser 100@ to define the transformation between the world and the laser
+    ** @rosrun urg_node urg_node _ip_address:=192.168.0.10@ to communicate with the sensor
+    ** @rqt@
