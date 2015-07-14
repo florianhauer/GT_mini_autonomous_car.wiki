@@ -28,7 +28,13 @@ h2. Laser rangefinder Hokuyo
 h2. IMU
 
 
-h2. Optical flow sensor
+h2. Optical flow sensor px4flow
+* Get the sources, in your catkin workspace source directory
+@git clone git@@@github.com:cvg/px-ros-pkg.git@
+* Build the package, in you catkin workspace
+@catkin_make@
+* Connect the sensor with a USB cable
+
 
 
 h2. Camera
