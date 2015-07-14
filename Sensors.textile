@@ -1,4 +1,5 @@
 We put several sensors on our platform. Here is a quick description of how to set them up and make a quick test.
+We use a USB hub to have more USB connections available.
 
 h2. Laser rangefinder Hokuyo
 * We use the model 10LX which is for indoor use
