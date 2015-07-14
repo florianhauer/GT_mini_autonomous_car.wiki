@@ -43,7 +43,18 @@ h2. Automatically activate PWM when the board is started
 
 
 h2. Controlling from the command line
-
+* Go to the PWM directory
+@cd /sys/devices/platform/tegra-pwm/pwm/pwmchip0/@
+* Go to the desired output to control, say pwm0 (steering)
+@cd pwm0@
+* Set period for the PWM
+@echo 10000000 > period@
+* Set duty cycle
+@echo 1500000 > duty@
+* Enable output
+@echo 1 > enable@
+* Change the duty value to control the output. For the steering case and my setup, valid duty values are between 1100000 and 1900000
+@echo 1750000 > duty@
 
 h2. Controlling with a joystick
 * Clone the Github repository in your catkin workspace
