@@ -27,3 +27,4 @@ h2. Installing Software
 * Install a C++ compiler @sudo apt-get install build-essential@
 * Install ROS Indigo for ARM ("link":http://wiki.ros.org/indigo/Installation/UbuntuARM)
 * Create a ROS workspace ("link":http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment#Create_a_ROS_Workspace)
+* Some possibly useful extra post install stuff in "here":https://cyclicredundancy.wordpress.com/2014/05/10/flashing-the-rootfs-on-a-nvidia-jetson-tk1/ such as setting time automatically with ntp. Note that most universities have their own ntp server and block outside ntp requests, so if you are on a university network, you should probably use the ntp provided on the network.
