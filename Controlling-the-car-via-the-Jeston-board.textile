@@ -18,6 +18,19 @@ The splits are made here with old servo cable because I didn't have split wires.
 !images/optoisolator1.jpg!
 !images/optoisolator2.jpg!
 
+h2. Activate PWM on the board
+* Those instruction need to be done as su
+@sudo su@
+* Go to the PWM directory (might be slightly different depending on version)
+@cd /sys/devices/platform/tegra-pwm/pwm/pwmchip0/@
+* Activate pwm0 and pwm2
+@echo 0 > export@
+@echo 2 > export@
+* Allow any user to control the output
+@chmod -R 777 pwm0/ pwm2/@
+* Exit su
+@exit@
+
 h2. Controlling from the command line
 
 
