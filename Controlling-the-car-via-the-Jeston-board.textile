@@ -1,3 +1,6 @@
+WARNING: Always disconnect the car battery before stopping any software controlling the car!
+
+
 Make sure the car battery is fully charged and set the ESC to use mode 3 (50%,"link":https://traxxas.com/support/Programming-Your-Traxxas-Electronic-Speed-Control) to reduced the risk the power of the car until everything works.
 
 h2. Electronics
