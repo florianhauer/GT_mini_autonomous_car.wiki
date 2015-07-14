@@ -14,7 +14,7 @@ h2. Laser rangefinder Hokuyo
 * On the Jetson, edit the new network:
     ** Set a fixed IP 192.168.0.1 with mask 255.255.255.0 in IPv4 Settings
     ** Click the Routes... button and select "Use this connection only for ressources on its network"
-* The connection to the new network should now be established
+* The connection to the new network should now be established. You might want to power off and on the Hokuyo to reset the connection properly.
 * To test, we need to install some packages:
    ** @sudo apt-get install ros-indigo-urg-node@ to communicate with the Hokuyo
    ** @sudo apt-get install ros-indigo-rviz ros-indigo-rqt*@ for visualization
@@ -22,4 +22,4 @@ h2. Laser rangefinder Hokuyo
     ** @roscore@ to start ROS
     ** @rosrun tf static_transform_publisher 0.0 0.0 0.0 0.0 0.0 0.0 map laser 100@ to define the transformation between the world and the laser
     ** @rosrun urg_node urg_node _ip_address:=192.168.0.10@ to communicate with the sensor
-    ** @rqt@
+    ** @rqt@, go to Plugins/Visualization/Rviz (somehow I get it to work in rqt but not by itself), click on the "Add" button in Rviz, then "By Topic" and select "/scan", you should now see the laser measurements
