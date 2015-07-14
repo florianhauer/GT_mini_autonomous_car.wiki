@@ -54,9 +54,9 @@ h2. Controlling from the command line
 * Enable output
 @echo 1 > enable@
 * Connect the battery, and push the button on the ESC to get it started (it will only start if the throttle signal correspond to idle, that is, do the last 3 lines for pwm2 too)
-* Before killing the software, disconnect the car battery
 * Change the duty value to control the output. For the steering case and my setup, valid duty values are between 1100000 and 1900000
 @echo 1750000 > duty@
+* Disconnect the car battery when done
 
 h2. Controlling with a joystick
 * Clone the Github repository in your catkin workspace
