@@ -25,10 +25,17 @@ h2. Laser rangefinder Hokuyo
     ** @rosrun urg_node urg_node _ip_address:=192.168.0.10@ to communicate with the sensor
     ** @rqt@, go to Plugins/Visualization/Rviz (somehow I get it to work in rqt but not by itself), click on the "Add" button in Rviz, then "By Topic" and select "/scan", you should now see the laser measurements
 
-h2. IMU
+h2. IMU - Razor 9dof
+* Connect the IMU as shown below (interface ttyTH1)
+!images/electronics_schematics.jpg!
+!images/imu.jpg!
+* Follow the installation isntruction "here":http://wiki.ros.org/razor_imu_9dof
+* To load the firmware on the board:
+    ** Arduino does not recognize ttyTH1, to solve that, create a symlink to ttyS5 or another one if this one is in use
+@sudo ln -s /dev/ttyTHS1 /dev/ttyS5@
+    ** Only the transmission channels are connected, so Arduino software cannot force the imu to reboot in order to upload the firmware, to solve that, hit the reset button on the imu just before the upload. It might take a couple tries since the time during which you can start the upload is pretty short
 
-
-h2. Optical flow sensor px4flow
+h2. Optical flow sensor - px4flow
 !images/px4flow.jpg!
 * Get the sources, in your catkin workspace source directory
 @git clone git@@@github.com:cvg/px-ros-pkg.git@
