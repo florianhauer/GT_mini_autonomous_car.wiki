@@ -19,7 +19,7 @@ The splits are made here with old servo cable because I didn't have split wires.
 !images/optoisolator2.jpg!
 
 h2. Activate PWM on the board
-* Those instruction need to be done as su
+* Those instructions need to be done as su
 @sudo su@
 * Go to the PWM directory (might be slightly different depending on version)
 @cd /sys/devices/platform/tegra-pwm/pwm/pwmchip0/@
