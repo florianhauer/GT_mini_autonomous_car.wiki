@@ -34,6 +34,11 @@ h2. Optical flow sensor px4flow
 * Build the package, in you catkin workspace
 @catkin_make@
 * Connect the sensor with a USB cable
+* In src/px-ros-pkg/drivers/px4flow/launch/px4flow_parameters.yaml, set up the right interface, ttyACM0 for me
+* Launch 
+@roslaunch src/px-ros-pkg/drivers/px4flow/launch/px4flow.launch@
+* Look at the data
+@rostopic echo /px4flow/opt_flow@
 
 
 
