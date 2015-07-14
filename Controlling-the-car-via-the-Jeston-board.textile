@@ -31,6 +31,17 @@ h2. Activate PWM on the board
 * Exit su
 @exit@
 
+h2. Automatically activate PWM when the board is started
+* If you haven't already, clone the git repository
+@git clone git@@@github.com:florianhauer/GT_mini_autonomous_car.git@
+* In pwm_sysfs_driver/install/, there are 3 scripts:
+    * pwm_sysf.sh: Activate/deactivate pwm0 and pwm2
+    * pwm_conf.sh: Defines when the previous script should be called
+    * install_pwm_sysfs_root.sh: Installs the previous 2 scripts
+* If any changes were necessary in the previous section, report those changes in pwm_sysf.sh
+* Run install_pwm_sysfs_root.sh and now PWM should be activated when the board is started
+
+
 h2. Controlling from the command line
 
 
