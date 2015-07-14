@@ -36,6 +36,10 @@ h2. IMU - Razor 9dof
     ** Only the transmission channels are connected, so Arduino software cannot force the imu to reboot in order to upload the firmware, to solve that, hit the reset button on the imu just before the upload. It might take a couple tries since the time during which you can start the upload is pretty short
 * Create the configuration file as described in the isntructions
 * Set the port to ttyTHS1 in the configuration file
+* Install dependencies for visualization
+@sudo apt-get install python-wxgtk2.8 python-wxtools wx2.8-i18n@
+* Launch the publication and visualization
+@roslaunch razor_imu_9dof razor-pub-and-display.launch@
 
 
 h2. Optical flow sensor - px4flow
