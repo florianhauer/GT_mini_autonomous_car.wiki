@@ -6,3 +6,15 @@ h2. Laser rangefinder Hokuyo
 * A JST connector is used for power and other controls
 * We use a JST breakout ("link":https://www.sparkfun.com/products/11818) and a Jack barrel ("link":https://www.sparkfun.com/products/10288) to have more convenient power connection
 !images/hokuyo.jpg!
+* The battery we use to power the board has 2 outputs:
+    ** 9-12V that we use for the board
+    ** 16-20V that we are going to use for the Hokuyo
+* Connect the Ethernet to the board and power the Hokuyo connecting the battery to the Jack barrel
+* A blue light should turn on on the Hokuyo, and a new network should be detected on the board
+* On the Jetson, edit the new network:
+    ** Set a fixed IP 192.168.0.1 with mask 255.255.255.0 in IPv4 Settings
+    ** Click the Routes... button and select "Use this connection only for ressources on its network"
+* The connection to the new network should now be established
+* To test, we need to install some packages:
+   ** @sudo apt-get install ros-indigo-urg-node@ to communicate with the Hokuyo
+   ** @sudo apt-get install ros-indigo-rviz@ for visualization
