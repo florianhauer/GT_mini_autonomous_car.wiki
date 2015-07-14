@@ -23,3 +23,11 @@ h2. Laser rangefinder Hokuyo
     ** @rosrun tf static_transform_publisher 0.0 0.0 0.0 0.0 0.0 0.0 map laser 100@ to define the transformation between the world and the laser
     ** @rosrun urg_node urg_node _ip_address:=192.168.0.10@ to communicate with the sensor
     ** @rqt@, go to Plugins/Visualization/Rviz (somehow I get it to work in rqt but not by itself), click on the "Add" button in Rviz, then "By Topic" and select "/scan", you should now see the laser measurements
+
+h2. IMU
+
+
+h2. Optical flow sensor
+
+
+h2. Camera
