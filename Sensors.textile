@@ -17,4 +17,4 @@ h2. Laser rangefinder Hokuyo
 * The connection to the new network should now be established
 * To test, we need to install some packages:
    ** @sudo apt-get install ros-indigo-urg-node@ to communicate with the Hokuyo
-   ** @sudo apt-get install ros-indigo-rviz@ for visualization
+   ** @sudo apt-get install ros-indigo-rviz ros-indigo-rqt*@ for visualization
