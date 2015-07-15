@@ -56,7 +56,7 @@ h2. Optical flow sensor - px4flow
 @rostopic echo /px4flow/opt_flow@
 
 h2. Camera - Point Grey FireFly USB 2
-* Download and install FlyCapture 2 for arm processor from "www.ptgrey.com/dowmloads/":http://www.ptgrey.com/dowmloads/
+* Download and install FlyCapture 2 for arm processor from "www.ptgrey.com/downloads/":http://www.ptgrey.com/downloads/
 * Clone the ros node repository in you catkin workspace source directory
 @git clone git@@@github.com:ros-drivers/pointgrey_camera_driver.git@
 * Install dependencies
