@@ -2,3 +2,17 @@ We attach everything on 2 layers that will be screwed to the stand-off screws ad
 
 We used foam/cardboard sheets as a base for the layers. They will replaced by something more sturdy once we have a final design.
 
+h2. Bottom layer
+
+Empty board
+!images/bottom_empty.jpg!
+With screws
+!images/bottom_screws.jpg!
+HDD underneath to log data
+!images/bottom_hdd.jpg!
+Full board
+!images/bottom_full.jpg!
+Full board on the car
+!images/bottom_car.jpg!
+
+h2. Top layer
