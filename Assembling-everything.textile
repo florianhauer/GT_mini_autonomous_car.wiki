@@ -16,3 +16,13 @@ Full board on the car
 !images/bottom_car.jpg!
 
 h2. Top layer
+
+Empty board
+!images/top_empty.jpg!
+With screws
+!images/top_screws.jpg!
+Full board
+!images/top_full.jpg!
+Full board on the car
+!images/assembly1.jpg!
+!images/assembly2.jpg!
